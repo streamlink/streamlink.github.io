@@ -14,12 +14,12 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/_static/favicon-16x16.png">
   <link rel="shortcut icon" href="/_static/favicon.ico">
   <link rel="manifest" href="/_static/site.webmanifest">
-  <meta property="og:title" content="Changelog - Streamlink 8.6.3+46.g3100e27 documentation">
+  <meta property="og:title" content="Changelog - Streamlink 8.6.3+47.gce38c84 documentation">
   <meta property="og:description" content="A command-line utility that extracts streams from various services and pipes them into a video player of choice.">
   <meta property="og:image" content="/_static/opengraph-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-        <title>Changelog - Streamlink 8.6.3+46.g3100e27 documentation</title>
+        <title>Changelog - Streamlink 8.6.3+47.gce38c84 documentation</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
@@ -179,7 +179,7 @@
       </label>
     </div>
     <div class="header-center">
-      <a href="index.html"><div class="brand">Streamlink 8.6.3+46.g3100e27 documentation</div></a>
+      <a href="index.html"><div class="brand">Streamlink 8.6.3+47.gce38c84 documentation</div></a>
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
@@ -207,7 +207,7 @@
   <p class="sidebar-brand-oneliner">A command-line utility that extracts streams from various services and pipes them into a video player of choice.</p>
 </a>
 <div class="sidebar-versions centered" role="note" aria-label="versions">
-  <pre class="sidebar-versions-current">8.6.3+46.g3100e27</pre>
+  <pre class="sidebar-versions-current">8.6.3+47.gce38c84</pre>
   <dl class="sidebar-versions-others">
     <dd><a href="/changelog.html" class="">Stable</a></dd>
     <dd><a href="/latest/changelog.html" class="version-current">Latest</a></dd>
@@ -319,6 +319,28 @@
   
   <section id="changelog">
 <h1>Changelog<a class="headerlink" href="#changelog" title="Link to this heading">¶</a></h1>
+<section id="streamlink-8-7-0-2026-12-27">
+<h2>streamlink 8.7.0 (2026-12-27)<a class="headerlink" href="#streamlink-8-7-0-2026-12-27" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Added: <code class="docutils literal notranslate"><span class="pre">--args-from-stdin</span></code> for piping CLI arguments via stdin (<a class="reference external" href="https://github.com/streamlink/streamlink/pull/7195">#7195</a>)</p></li>
+<li><p>Fixed: named pipe streams on POSIX causing buffered write bursts on Python 3.14+ (<a class="reference external" href="https://github.com/streamlink/streamlink/pull/7244">#7244</a>)</p></li>
+<li><p>Fixed: version check not using Streamlink’s HTTP session (<a class="reference external" href="https://github.com/streamlink/streamlink/pull/7186">#7186</a>)</p></li>
+<li><p>Fixed: <code class="docutils literal notranslate"><span class="pre">KeyError</span></code> in <code class="docutils literal notranslate"><span class="pre">update_qsd()</span></code> (<a class="reference external" href="https://github.com/streamlink/streamlink/pull/7232">#7232</a>)</p></li>
+<li><p>Updated plugins:</p>
+<ul>
+<li><p>kick: fixed VODs (<a class="reference external" href="https://github.com/streamlink/streamlink/pull/7228">#7228</a>)</p></li>
+<li><p>la7tv: new plugin (<a class="reference external" href="https://github.com/streamlink/streamlink/pull/7215">#7215</a>)</p></li>
+<li><p>lnk: rewritten and fixed plugin (<a class="reference external" href="https://github.com/streamlink/streamlink/pull/7229">#7229</a>)</p></li>
+<li><p>sport1: new plugin (<a class="reference external" href="https://github.com/streamlink/streamlink/pull/7233">#7233</a>)</p></li>
+<li><p>tiktok: fixed live streams and VODs (<a class="reference external" href="https://github.com/streamlink/streamlink/pull/7247">#7247</a>)</p></li>
+<li><p>twitch: added <code class="docutils literal notranslate"><span class="pre">--twitch-auth-token=TOKEN</span></code> as an alias for <code class="docutils literal notranslate"><span class="pre">--twitch-api-header=&quot;Authorization=OAuth</span> <span class="pre">TOKEN&quot;</span></code> (<a class="reference external" href="https://github.com/streamlink/streamlink/pull/7196">#7196</a>)</p></li>
+<li><p>vimeo: fixed API URL and switched to <code class="docutils literal notranslate"><span class="pre">player_embed_url</span></code> (<a class="reference external" href="https://github.com/streamlink/streamlink/pull/7241">#7241</a>)</p></li>
+<li><p>vkvideolive: fixed stream type values (<a class="reference external" href="https://github.com/streamlink/streamlink/pull/7240">#7240</a>)</p></li>
+</ul>
+</li>
+</ul>
+<p><a class="reference external" href="https://github.com/streamlink/streamlink/compare/8.6.3...8.7.0">Full changelog</a></p>
+</section>
 <section id="streamlink-8-6-3-2026-10-29">
 <h2>streamlink 8.6.3 (2026-10-29)<a class="headerlink" href="#streamlink-8-6-3-2026-10-29" title="Link to this heading">¶</a></h2>
 <ul class="simple">
@@ -2412,6 +2434,7 @@ code refactors to the existing code-base.</p>
           <div class="toc-tree">
             <ul>
 <li><a class="reference internal" href="#">Changelog</a><ul>
+<li><a class="reference internal" href="#streamlink-8-7-0-2026-12-27">streamlink 8.7.0 (2026-12-27)</a></li>
 <li><a class="reference internal" href="#streamlink-8-6-3-2026-10-29">streamlink 8.6.3 (2026-10-29)</a></li>
 <li><a class="reference internal" href="#streamlink-8-6-2-2026-10-07">streamlink 8.6.2 (2026-10-07)</a></li>
 <li><a class="reference internal" href="#streamlink-8-6-1-2026-09-16">streamlink 8.6.1 (2026-09-16)</a></li>
@@ -2535,7 +2558,7 @@ code refactors to the existing code-base.</p>
       
     </aside>
   </div>
-</div><script src="_static/documentation_options.js?v=34786188"></script>
+</div><script src="_static/documentation_options.js?v=f09771eb"></script>
     <script src="_static/doctools.js?v=9bcbadda"></script>
     <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="_static/scripts/furo.js?v=46bd48cc"></script>
