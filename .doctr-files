@@ -40,8 +40,6 @@
 ./_sources/plugins.rst.txt
 ./_sources/support.rst.txt
 ./_sources/thirdparty.rst.txt
-./_sphinx_design_static/design-tabs.js
-./_sphinx_design_static/sphinx-design.min.css
 ./_static/apple-touch-icon.png
 ./_static/basic.css
 ./_static/debug.css
